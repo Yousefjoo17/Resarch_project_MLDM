@@ -1,0 +1,26 @@
+VENUE SELECTION (Checklist items 1.1 - 1.4)
+
+1.1 Selected venue and track
+- Venue: 58emes Journees de Statistique (JdS 2027), organised by the Societe Francaise de Statistique (SFdS), hosted by Universite Grenoble Alpes.
+- Website: https://jds2027.sciencesconf.org/
+- Track: Biostatistics / Medicine & Epidemiology.
+- Format: short communication with a 2 to 6 page long text in the official JdS LaTeX template, plus bilingual abstracts (French and English).
+
+1.2 How we discovered the venue
+- We searched for French-language statistics conferences that accept applied work on French public data.
+- We found the SFdS annual congress through the SFdS website, which lists the JdS series and links to the current edition.
+- The call for communications for JdS 2027 is hosted on the Sciencesconf platform, where the track list and the submission instructions are published.
+- We chose the Biostatistics / Medicine & Epidemiology track because our study analyses a health outcome (asthma hospitalisations) at the population level.
+
+1.3 How we verified the venue's reputation
+- The SFdS is the French learned society for statistics. Its annual JdS congress is the main national meeting for French-speaking statisticians.
+- The congress has a long history: the 2027 edition is the 58th.
+- Submissions go through a scientific review, and accepted long texts appear in the online proceedings on Sciencesconf.
+- The organising institution (Universite Grenoble Alpes) and the SFdS programme structure (thematic tracks and groups) are listed on the official conference page.
+- Before submission, we check the official page for the current deadlines, the review process, and the proceedings policy, and we update this file if any detail differs.
+
+1.4 Relevance to our work
+- Our paper is an ecological statistical study of general practitioner accessibility (APL) and age-standardised asthma hospitalisations across 100 French departments.
+- It uses classical statistical methods that fit the congress audience: Pearson and Spearman correlation, OLS regression with HC3 robust standard errors, Variance Inflation Factors, Cook's distance, and formal sensitivity analysis.
+- The topic belongs to epidemiology and public health, and it relies on official French data (DREES and INSEE).
+- The audience of French-speaking statisticians and biostatisticians is well placed to give methodological feedback on ecological inference and on territorial health data.
